@@ -1,0 +1,33 @@
+{
+  "version": "4.8.6.4",
+  "git": {
+    "dssat": {
+      "url": "https://github.com/DSSAT/dssat-csm-os",
+      "tag": "v4.8.6.4",
+      "commit": "25c93b9a2f73f8ec45bf441b198dac5fb7b22849"
+    },
+    "examples": {
+      "url": "https://github.com/DSSAT/dssat-csm-data",
+      "tag": "v4.8.6.0",
+      "commit": "6f83f1f0197c3e0afee5467a2a4a77249e27a6de",
+      "only": ["/Maize/UFGA8201.MZX", "/Weather/UFGA8201.WTH", "/Soil/SOIL.SOL"]
+    },
+    "gcc": {
+      "url": "https://github.com/gcc-mirror/gcc",
+      "tag": "releases/gcc-13.2.0",
+      "commit": "c891d8dc23e1a46ad9f3e757d09e57b500d40044",
+      "only": ["/COPYING3", "/COPYING.RUNTIME", "/libquadmath/"]
+    },
+    "mingw": {
+      "url": "https://github.com/mingw-w64/mingw-w64",
+      "tag": "v11.0.1",
+      "commit": "c3e587c067a00a561899d49d3e63a659e38802ec",
+      "only": ["/COPYING.MinGW-w64-runtime/", "/mingw-w64-libraries/winpthreads/COPYING"]
+    }
+  },
+  "compiler": {
+    "gfortran": "13.2.0",
+    "url": "https://github.com/StrawberryPerl/Perl-Dist-Strawberry/releases/download/SP_54221_64bit/strawberry-perl-5.42.2.1-64bit-portable.zip",
+    "sha256": "32d83be90cf04b807cfb9477482bc36302cdee6f5b04cf57e81adecbd8f07898"
+  }
+}

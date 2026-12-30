@@ -1,0 +1,18 @@
+DSSAT Cropping System Model, built for Windows by the EarthCrop project.
+
+This is an unmodified build of the official source, https://github.com/DSSAT/dssat-csm-os.
+manifest.json gives the exact version, source commit and compiler. This build is not
+made, checked or endorsed by the DSSAT Foundation.
+
+dscsm048.exe also contains parts of the libraries that come with its compiler.
+The licenses folder holds the full texts.
+
+DSSAT                       BSD 3-Clause                    DSSAT.txt
+libgfortran, libgcc         GPL 3 with the GCC Runtime      GCC-COPYING3.txt
+                            Library Exception               GCC-COPYING.RUNTIME.txt
+libquadmath                 LGPL 2.1 or later               GCC-COPYING.LIB.txt
+MinGW-w64 runtime           several permissive licenses     MinGW-w64-runtime.txt
+winpthreads                 MIT and BSD                     MinGW-w64-winpthreads.txt
+
+The source of DSSAT and libquadmath, and the script that builds the program from
+them, are in the file dssat-<version>-sources.zip next to this download.
